@@ -115,7 +115,28 @@ npm run dev        # Start development server
 npm run build      # Build for production
 npm run preview    # Preview production build
 npm run lint       # Run ESLint
+npm run deploy     # Deploy to GitHub Pages (manual)
 ```
+
+## 🌐 Live Demo
+
+The website is automatically deployed to GitHub Pages and can be accessed at:
+**https://adrianccrs.github.io/is1-classnotes/**
+
+### Deployment
+
+The project is configured for automatic deployment to GitHub Pages using GitHub Actions. Every push to the main branch triggers a new deployment.
+
+#### Manual Deployment
+```bash
+npm run deploy
+```
+
+#### Automatic Deployment
+- Configured with GitHub Actions workflow
+- Triggers on every push to main branch
+- Uses Node.js 18 and npm for building
+- Deploys to GitHub Pages automatically
 
 ## 📱 Responsive Design
 
